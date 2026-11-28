@@ -1,0 +1,13 @@
+# Personal user database, logs, API keys, and cached audio
+data/
+
+# Release zip artifacts
+release/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Node dependencies (frontend/dist IS intentionally tracked so users don't need Node.js to install!)
+frontend/node_modules/
+.DS_Store
