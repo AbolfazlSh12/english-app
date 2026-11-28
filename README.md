@@ -6,27 +6,26 @@
 
 ## ⚡ نصب بسیار سریع (کمتر از ۱۰ ثانیه)
 
-تنها پیش‌نیاز اجرا، **Python 3** است (که روی لینوکس و مک به‌صورت پیش‌فرض وجود دارد و در ویندوز هم نصاب به‌صورت خودکار بررسی و نصب می‌کند).
+تنها پیش‌نیاز اجرا، **Python 3** است (بدون نیاز به نصب Node.js یا پکیج اضافه).
 
 ### 🐧 لینوکس (Ubuntu / Debian / Fedora / Arch / Mint) و 🍎 مک (macOS)
-فایل فشرده را خارج (Extract) کنید و در پوشه برنامه این دستور را بزنید:
+فقط این دستور تک‌خطی را در ترمینال کپی و اجرا کنید:
 ```bash
-bash install.sh
+git clone https://github.com/AbolfazlSh12/english-app.git && cd english-app && bash install.sh
 ```
 تمام شد! آیکون **AirEnglish** به منوی برنامه‌ها و دسکتاپ اضافه می‌شود و برنامه خودکار باز می‌شود.  
 *(از این پس در هر جای ترمینال هم بنویسید `airenglish` برنامه باز می‌شود.)*
 
 ### 🪟 ویندوز (Windows 10 / 11)
-فایل فشرده را خارج (Extract) کنید و فقط روی فایل زیر **دابل‌کلیک** کنید:
+۱. مخزن را Clone کنید (یا از بالای همین صفحه دکمه سبز **Code ▾ -> Download ZIP** را بزنید و از حالت فشرده خارج کنید):
+```powershell
+git clone https://github.com/AbolfazlSh12/english-app.git
+```
+۲. وارد پوشه `english-app` شوید و روی فایل زیر **دابل‌کلیک** کنید:
 ```text
 Install-Windows.bat
 ```
 آیکون **AirEnglish** روی دسکتاپ و منوی Start ساخته می‌شود و برنامه بدون پنجره سیاه ترمینال اجرا می‌شود!
-
-### 🌐 نصب مستقیم از Git (در صورت قرار دادن روی GitHub)
-```bash
-git clone <REPO_URL> && cd AirEnglish && bash install.sh
-```
 
 ---
 
